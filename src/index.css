@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+.container{
+  @apply
+  /* w-full */
+  mx-auto
+  min-h-screen
+  bg-gray-200
+  flex
+  /* justify-between */
+  items-center
+}
+
+.card{
+  @apply
+  bg-white
+  w-96
+  p-6
+  rounded-xl
+  shadow-lg
+}
+.title{
+  @apply
+  text-3xl
+  font-bold
+  text-center
+  mb-4
+}
+.input-box{
+  @apply
+  border
+  border-gray-400
+  p-2
+  rounded-lg
+  w-full
+  mb-3
+
+}
+.add-btn{
+  @apply
+  mb-6
+  mt-6
+  bg-blue-500
+  text-white
+  px-4
+  py-2
+  rounded-lg
+  w-full
+}
+.expense-container{
+  @apply
+  mt-4
+  flex
+  flex-col
+  gap-2
+
+}
+.expense-card{
+  @apply
+  bg-gray-100
+  p-3
+  rounded-lg
+  flex
+  justify-between
+}
+
+/* Table Container */
+.table-container {
+  @apply overflow-x-auto mt-6;
+}
+
+/* Table */
+.expense-table {
+  @apply w-full border border-gray-300 shadow-md rounded-lg overflow-hidden;
+}
+
+/* Table Header */
+.expense-table thead {
+  @apply bg-blue-500 text-white;
+}
+
+.expense-table th {
+  @apply 
+  px-4 
+  py-3 
+  text-left;
+}
+
+/* Table Body */
+.expense-table td {
+  @apply
+  px-4 
+  py-3;
+}
+
+.expense-row {
+  @apply border-b hover:bg-gray-100 transition;
+}
+
+/* Amount Text */
+.amount-text {
+  @apply font-semibold text-green-600;
+}
+
+/* Category Badge */
+.category-badge {
+  @apply bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm;
+}
+
+/* Delete Button */
+.delete-btn {
+  @apply 
+  bg-red-500 
+  hover:bg-red-600 
+  text-white 
+  px-3 
+  py-1 
+  rounded-md 
+  transition;
+}
+
+/* Select Dropdown */
+.select-box {
+  @apply 
+  w-full 
+  px-4 
+  py-2 
+  mt-3 
+  border 
+  border-gray-300 
+  rounded-lg 
+  bg-white 
+  shadow-sm 
+  outline-none 
+  cursor-pointer;
+  @apply 
+  focus:ring-2 
+  focus:ring-blue-400 
+  focus:border-blue-400;
+  @apply hover:border-blue-300 transition;
+}
+
+/* Optional Label */
+.select-label {
+  @apply block text-sm font-semibold text-gray-700 mt-4 mb-1;
+}
+/* Total Expense Box */
+.total-expense {
+  @apply mt-6 text-2xl font-bold text-center;
+  @apply bg-white shadow-md rounded-xl p-4;
+  @apply text-green-600 border border-green-200;
+}
